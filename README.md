@@ -40,6 +40,8 @@ No installation wizard is required.
 
 ## Screenshot
 
+![Windows 95 BMP Viewer](./screenshot.png)
+
 Windows 95 BMP Viewer displaying the Magic Forest bitmap image
 on a classic Windows 95 desktop.
 
