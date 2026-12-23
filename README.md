@@ -40,10 +40,8 @@ No installation wizard is required.
 
 ## Screenshot
 
-Windows 95 BMP Viewer running on a classic Windows 95
-desktop, displaying the Magic Forest bitmap image.
-
-![Windows 95 BMP Viewer Screenshot](screenshot.webp)
+Windows 95 BMP Viewer displaying the Magic Forest bitmap image
+on a classic Windows 95 desktop.
 
 The application features a classic Windows 95 interface,
 a dedicated image viewing area, scrollbars, and convenient
