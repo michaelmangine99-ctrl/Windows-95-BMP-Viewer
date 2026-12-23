@@ -38,6 +38,18 @@ No installation wizard is required.
 5. Use the available zoom controls to enlarge or reduce the image.
 6. Select fit-to-window or actual-size viewing as desired.
 
+## Screenshot
+
+Windows 95 BMP Viewer running on a classic Windows 95
+desktop, displaying the Magic Forest bitmap image.
+
+![Windows 95 BMP Viewer Screenshot](screenshot.webp)
+
+The application features a classic Windows 95 interface,
+a dedicated image viewing area, scrollbars, and convenient
+File, View, and Help menus. Its lightweight design preserves
+the look and feel of traditional Windows desktop utilities.   
+
 ## Running on Modern Computers
 
 The application can also be used through a Windows 95 virtual machine using virtualization or emulation software such as:
